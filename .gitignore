@@ -1,0 +1,7 @@
+.env
+brand_guide.txt
+brand_facts.txt
+venv/
+__pycache__/
+*.pyc
+.vscode/
